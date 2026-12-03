@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+<title id="title">Nigahen eye sketch</title><desc id="desc">A pair of expressive charcoal-style eyes on a warm paper background.</desc>
+<defs>
+ <filter id="paper"><feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 .10"/></feComponentTransfer></filter>
+ <filter id="soft"><feGaussianBlur stdDeviation="2.2"/></filter>
+</defs>
+<rect width="1200" height="420" fill="#e9e5dc"/><rect width="1200" height="420" filter="url(#paper)" opacity=".45"/>
+<g fill="none" stroke="#242321" stroke-linecap="round" stroke-linejoin="round">
+ <g stroke-width="8">
+  <path d="M85 218 Q255 42 505 191 Q550 220 573 271 Q520 224 464 205 Q255 125 85 218Z"/>
+  <path d="M630 272 Q684 205 738 185 Q954 106 1114 204 Q940 153 780 218 Q698 251 630 272Z"/>
+ </g>
+ <g stroke-width="4">
+  <path d="M103 215 Q260 72 484 193"/><path d="M646 265 Q827 116 1096 203"/>
+  <path d="M133 253 Q290 317 483 228"/><path d="M654 280 Q843 333 1068 237"/>
+  <path d="M95 211 Q73 182 62 160"/><path d="M1087 204 Q1121 185 1141 164"/>
+  <path d="M148 178 Q112 160 92 138"/><path d="M1040 177 Q1084 158 1106 137"/>
+ </g>
+ <g fill="#242321" stroke="none">
+  <ellipse cx="319" cy="213" rx="68" ry="66"/><ellipse cx="864" cy="231" rx="65" ry="63"/>
+  <circle cx="299" cy="187" r="10" fill="#e9e5dc"/><circle cx="844" cy="206" r="9" fill="#e9e5dc"/>
+ </g>
+ <g stroke-width="5">
+  <path d="M225 145 Q173 112 137 116"/><path d="M243 135 Q198 94 168 96"/><path d="M273 128 Q236 87 214 81"/>
+  <path d="M892 153 Q936 112 975 110"/><path d="M923 145 Q973 104 1008 102"/><path d="M955 143 Q1006 117 1040 121"/>
+ </g>
+ <g stroke-width="2.5" opacity=".8">
+  <path d="M252 279 Q330 299 397 277"/><path d="M775 299 Q863 322 946 292"/>
+  <path d="M171 295 Q235 321 284 324"/><path d="M950 322 Q1011 303 1063 278"/>
+  <path d="M172 101 Q290 48 406 111"/><path d="M804 100 Q925 46 1032 100"/>
+ </g>
+</g>
+</svg>
