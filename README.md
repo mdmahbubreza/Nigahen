@@ -366,9 +366,9 @@ An AI-powered innovation challenge bringing together developers and builders to 
 **Team Name:** Nigahen
 
 **Team Members:**
-- Member 1
-- Member 2
-- Member 3
+https://github.com/mdmahbubreza
+https://github.com/kasimlohar
+https://github.com/krakos-afk
 
 ---
 
